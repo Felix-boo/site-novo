@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+    <title>Contactos - Mabai Projects</title>
+    <link rel="stylesheet"
+        href="https://fonts.googleapis.com/css2?family=Merriweather:wght@700&family=Source+Sans+3:wght@400;700&display=swap">
+         <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <header>
+            <div class="brand">Mabai Projects</div>
+            <nav><a href="index.html">Início</a><a href="trabalhos.html">Trabalhos</a><a href="contactos.html"
+                    aria-current="page">Contactos</a></nav>
+    </header>
+    <main class="wrap-contactos">
+        <h1>Contactos</h1>
+        <p class="contacts">Telefone: <a href="tel:+258849486899">+258 84 948 6899</a><br>E-mail: <a
+                href="mailto:mabaiprojects@gmail.com">mabaiprojects@gmail.com</a><br>WhatsApp: <a
+                href="https://wa.me/258849486899" target="_blank" rel="noopener">enviar mensagem</a></p>
+        <section>
+            <h2>Pedir orçamento</h2>
+            <form id="f">
+                <label for="n">Nome<input id="n" required></label>
+                <label for="s">Serviço<select id="s">
+                        <option>Gesso cartonado</option>
+                        <option>Teto em PVC</option>
+                        <option>Sancas e iluminação</option>
+                        <option>Reparações</option>
+                    </select></label>
+                <label for="m">Local e detalhes<textarea id="m" rows="3"></textarea></label>
+                <button class="btn">Enviar pelo WhatsApp</button>
+                <a id="go" target="_blank" rel="noopener" hidden>Se o WhatsApp não abriu, toque aqui</a>
+            </form>
+        </section>
+        <script>document.getElementById('f').addEventListener('submit', function (e) { e.preventDefault(); function v(i) { return document.getElementById(i).value } var a = document.getElementById('go'); a.href = 'https://wa.me/258849486899?text=' + encodeURIComponent('Olá, sou ' + v('n') + '. Quero um orçamento: ' + v('s') + '. ' + v('m')); a.hidden = false; a.click() });</script>
+    </main>
+    <footer>
+        <div class="wrap">© 2026 Mabai Projects · Moçambique · +258 84 948 6899</div>
+    </footer>
+</body>
+
+</html>
